@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.2
+
+### Patch Changes
+
+- 49a65d2: build(deps-dev): bump lint-staged from 17.6.0 to 17.6.1
+- 929517c: build(deps-dev): bump lint-staged from 17.6.1 to 17.6.2
+- 4a5ccde: build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2
+- af0ff68: build(deps-dev): bump @changesets/cli from 3.0.3 to 3.1.0
+
 ## 2.1.1
 
 ### Patch Changes
