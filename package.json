@@ -34,7 +34,7 @@
     "standard": "17.1.2",
     "synclockver": "1.0.3",
     "ts-node": "10.9.2",
-    "typescript": "7.0"
+    "typescript": "7.1"
   },
   "dependencies": {
     "case-anything": "3.1.7",
